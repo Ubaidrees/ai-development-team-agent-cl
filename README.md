@@ -1,3 +1,18 @@
+# My Copy - Muhammad Ubaid Idrees
+
+This is my personal copy of my instructor **Sir Owais Rehmani's** AI
+Development Team Agent project, kept for my **Python for AI** coursework
+at Ashri Tech (NASTP). The app: you describe a Python program, and a
+team of AI agents (Planner, Developer, Reviewer) plans it, writes the
+code and reviews it, with live progress and a zip download at the end.
+
+**My own files in this repo:** `NOTES.md` (my study notes), `SETUP.md`
+(how to run it locally), `HOW-IT-WORKS.md` (the flow in my own words).
+
+The original project README by Sir Owais follows below.
+
+---
+
 # AI Development Team Agent
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
